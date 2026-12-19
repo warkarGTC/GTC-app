@@ -1,0 +1,2 @@
+-keep class androidx.browser.customtabs.** { *; }
+-keepattributes *Annotation*
